@@ -1,0 +1,9 @@
+{
+  "event": "DSRPTD Summit 2026",
+  "page": "https://tai.news/dsrptd-2026/",
+  "rule": "A section shows on the page once it has 4 or more items with approved true. booths and voices are added already approved when posted; interviews are added with approved true only after approval.",
+  "updated": "2026-12-10",
+  "booths": [],
+  "interviews": [],
+  "voices": []
+}
